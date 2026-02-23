@@ -1,0 +1,38 @@
+/* PS5 DualSense Clean Glow Style */
+
+body {
+    background: rgba(0,0,0,0) !important;
+}
+
+/* Controller Base */
+.controller {
+    transform: scale(1.15);
+    filter: brightness(1.1) contrast(1.15);
+}
+
+/* Face Buttons Glow */
+.button.pressed {
+    filter: drop-shadow(0 0 12px #00bfff) brightness(1.5);
+    transition: 0.05s ease-in-out;
+}
+
+/* D-Pad */
+.dpad .pressed {
+    filter: drop-shadow(0 0 10px #00bfff);
+}
+
+/* Shoulder Buttons */
+.bumpers .pressed,
+.triggers .pressed {
+    filter: drop-shadow(0 0 10px #00bfff);
+}
+
+/* Analog Sticks */
+.stick.pressed {
+    filter: drop-shadow(0 0 12px #ffffff);
+}
+
+/* Hide unnecessary labels */
+.label {
+    display: none !important;
+}
